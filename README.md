@@ -1,8 +1,6 @@
 # 🎯 AutoGen Slide Deck Builder
 **with Multi-Agent AI Collaboration**
 
-🌐 **See the Live Application**: [https://ai-slide-deck-builder.vercel.app/](https://ai-slide-deck-builder.vercel.app/)
-
 > **Generate, refine, and export complete slide decks using collaborating AutoGen agents. Watch the Outliner and Designer agents work together to create structured, professional presentations—instantly.** ⚡
 
 ---
@@ -189,14 +187,6 @@
 - **Vercel** - For Next.js deployment
 - **shadcn/ui** - For beautiful components
 - **Tailwind CSS** - For utility-first styling
-
----
-
-## 📞 Support
-
-- 📧 **Email**: support@aislidedeckbuilder.com
-- 🐛 **Issues**: [GitHub Issues](https://github.com/derril-tech/ai-slide-deck-builder/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/derril-tech/ai-slide-deck-builder/discussions)
 
 ---
 
